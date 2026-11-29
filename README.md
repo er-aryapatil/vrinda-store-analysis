@@ -43,7 +43,7 @@ Understand who buys, where they buy, and how sales perform, to help the store pl
 - Investigate reasons for returns and cancellations to cut losses.
 
 ## Dashboard Preview
-![Dashboard](images/dashboard.png)
+![Dashboard]dashboard.png)
 
 ## Files
 - `Vrinda_Store_excel_report.xlsx`: full workbook with data, pivots and dashboard
